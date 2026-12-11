@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🪡 KORELİ ÇEYİZ & EV TEKSTİLİii
+# 🪡 KORELİ ÇEYİZ & EV TEKSTİLİ
 
 ### *Modern, Hızlı ve Zarif E-Ticaret & Katalog Vitrini*
 
